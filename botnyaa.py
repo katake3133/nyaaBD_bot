@@ -42,7 +42,7 @@ for item in root.iter("item"):
 
     if guid and guid not in seen:
         seen.add(guid)
-        if PATTERN.search(title) and not EXCLUDE.search(title):
+        if PATTERN.search(title):
             new.append(f"📀 {title}\n📦 {size} | 🌱 {seeds}\n{guid}")
 
 if first_run:
